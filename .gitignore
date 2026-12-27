@@ -1,0 +1,28 @@
+# Referências privadas (ex.: 2 imagens Piko e pranchas comparativas compostas — fora do repo público)
+privado/
+evidencias/privado/
+**/piko-privado/**
+**/referencia-piko-privada/**
+*palacio-1931-blender-g0740i*
+*gotico-1931-refeito-blender-6iy2rd*
+
+# Arquivos temporários e backups automáticos do Blender
+*.blend1
+*.blend2
+*.crash.txt
+
+# Credenciais, chaves de assinatura Android e arquivos locais sensíveis
+*.keystore
+*.jks
+*.p12
+*.pem
+key.properties
+local.properties
+.env
+.env.*
+
+# Artefatos temporários de build/sistema
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

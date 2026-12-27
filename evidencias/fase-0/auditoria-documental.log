@@ -1,7 +1,11 @@
 OK · 134 arquivos de referencia-canonica/ conferidos por SHA-256 (0 divergências).
 OK · referencia-canonica/idle/testar.mjs passou integralmente.
 OK · referencia-canonica/idle/verificar.mjs passou integralmente.
-OK · 10 documentos próprios e 72 links internos validados.
+OK · 12 documentos próprios e 100 links internos validados.
+OK · Todos os 8 documentos em docs/ estão indexados no README.md.
 OK · Ficha canônica de Football Idle Tycoon sem campos vazios.
-CHECKLIST · 7 concluídos, 94 pendentes, 101 itens totais.
-NOTA · Esta verificação comprova integridade documental e referencial. Não comprova código de jogo, 3D, Piko/AAA ou build Android.
+OK · Padrão AAA Piko/Blender/Logo, 5 dimensões, hashes SHA-256 e regras de privacidade conferidos.
+OK · Guarda anti-contradição pós-B02 e higiene de caminhos locais (0 violações).
+OK · Privacidade Piko verificada no disco e no índice git (0 vazamentos).
+CHECKLIST · 10 concluídos, 103 pendentes, 113 itens totais.
+NOTA · Esta verificação comprova integridade documental, privacidade e sincronia referencial. Não comprova código de jogo, 3D, Piko/AAA ou build Android.

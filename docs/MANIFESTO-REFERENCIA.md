@@ -41,7 +41,7 @@ Este documento comprova a cópia integral, sem reinterpretação e sem seleção
 
 ## 4. Saída real da validação executada em `Football-Idle-Tycoon` `[TESTADO]`
 
-Executado em `2026-12-27` na raiz de `/home/antigravity/HERNESTOAUGUSTO/Football-Idle-Tycoon`:
+Executado em `2026-12-27` na raiz do repositório `Football-Idle-Tycoon`:
 
 - `diff -rq --exclude=.git ../Central-Hospital-Tycoon ./referencia-canonica` → **exit code 0 (`DIFF_OK`)**
 - `node referencia-canonica/idle/testar.mjs` → **exit code 0**:
