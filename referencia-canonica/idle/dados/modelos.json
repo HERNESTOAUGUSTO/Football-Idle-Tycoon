@@ -1,0 +1,66 @@
+{
+  "fluxo": {
+    "nome": "Fluxo de serviço",
+    "uso": "A demanda passa por postos e pode esperar entre eles.",
+    "estados": "entrada → fila → posto ocupado → conferência → saída",
+    "processar": "Registrar a hora de entrada e de início em cada fila. Liberar o posto ao concluir. Em saídas que exigem várias partes, esperar a última antes de liquidar.",
+    "retorno": "No retorno, concluir primeiro o trabalho já em execução. Se a fila seguinte encher, preservar o item pronto no posto até surgir uma vaga.",
+    "teste": "Desativar o último posto da rota. O acumulado pode subir, mas o total entregue por essa rota deve parar."
+  },
+  "ocupacao": {
+    "nome": "Reservas e ocupação",
+    "uso": "O recurso pertence a um cliente ou grupo por um intervalo.",
+    "estados": "pedido → reserva → ocupação → preparação → livre",
+    "processar": "Tratar o início como incluso e o fim como exclusivo. Alocar todos os recursos exigidos de uma vez. Incluir limpeza e montagem como ocupação adicional.",
+    "retorno": "Expirar reservas vencidas antes de distribuir vagas. Devolver a disponibilidade apenas depois da preparação, preservando o histórico de uso.",
+    "teste": "Simular reservas de 10 a 20 e de 20 a 30. Sem limpeza elas cabem no mesmo posto. Com dois minutos de limpeza, a segunda precisa começar às 22."
+  },
+  "estoque": {
+    "nome": "Estoque e validade",
+    "uso": "O saldo pode ser consumido, reservado, devolvido ou perdido.",
+    "estados": "entrada → disponível → reservado → utilizado ou liberado → baixa",
+    "processar": "Identificar origem, quantidade, validade e destino. Subtrair reservas do saldo livre. Registrar perdas separadamente do consumo produtivo.",
+    "retorno": "Avançar até o primeiro vencimento, esgotamento ou reabastecimento. Recalcular o que é produzível em cada intervalo, inclusive a interrupção por falta de insumo.",
+    "teste": "Reservar seis de dez unidades e tentar consumir cinco livres. A tentativa deve falhar ou consumir só quatro se o pedido permitir divisão."
+  },
+  "rede": {
+    "nome": "Rede e transporte",
+    "uso": "A mesma unidade percorre trechos e disputa horários com outras.",
+    "estados": "origem → espera por rota → em trânsito → transferência → destino",
+    "processar": "Reservar vaga, veículo e trecho. Incluir o tempo de fila no cálculo da chegada. Se houver escala, transferir o mesmo identificador entre nós.",
+    "retorno": "Processar chegadas antes de liberar nova partida elegível. Persistir posição, próximo trecho e horário previsto. Recalcular a rota somente se a anterior ficar inviável.",
+    "teste": "Interromper o trajeto no meio e reabrir. O item continua no trecho correto. Uma transferência interna não gera segunda entrada nem segunda passagem."
+  },
+  "lotes": {
+    "nome": "Lotes e preparação",
+    "uso": "O custo e o tempo dependem do agrupamento e da ordem de execução.",
+    "estados": "pedido → agrupamento → preparação → processamento → separação → entrega",
+    "processar": "Atribuir cada item a um lote. Travar a capacidade ao iniciar, considerar troca de configuração e registrar conclusão por item.",
+    "retorno": "Liquidar os lotes prontos até o instante de retorno. Se um lote aguarda matéria-prima ou decisão, continuar as outras linhas.",
+    "teste": "Com capacidade quatro e nove itens compatíveis, dois lotes não bastam. O terceiro pode sair incompleto pelo prazo se a política permitir."
+  },
+  "temporada": {
+    "nome": "Calendário e temporada",
+    "uso": "As decisões afetam disponibilidade futura, resultados e recuperação.",
+    "estados": "inscrição → preparação → evento simulado → resultado → descanso",
+    "processar": "Uma pessoa ou ativo ocupa uma atividade por vez. Conservar histórico por rodada, separar previsão de resultado e usar desempate estável.",
+    "retorno": "Resolver apenas eventos com política válida e equipe elegível. Preservar a semente e o índice do próximo evento para impedir sorteios repetidos.",
+    "teste": "Reabrir uma rodada já liquidada. Pontos, prêmio e desgaste não podem entrar novamente."
+  },
+  "projeto": {
+    "nome": "Projetos e dependências",
+    "uso": "Uma entrega depende de tarefas concluídas, especialidades e aprovações.",
+    "estados": "proposta → autorizada → execução → revisão → entrega",
+    "processar": "Guardar trabalho restante por tarefa e dependências. Distribuir as horas exclusivas de cada pessoa entre os projetos. Revisões reabrem só o que precisa mudar.",
+    "retorno": "Avançar até cada entrega ou falta de autorização. Distribuir horas restantes aos projetos elegíveis, sem adivinhar escolhas irreversíveis.",
+    "teste": "Uma pessoa com oito horas não entrega duas tarefas de seis no mesmo dia. Concluída a primeira, sobram duas horas para a segunda."
+  },
+  "territorio": {
+    "nome": "Território e cobertura",
+    "uso": "O lugar de uma construção altera quem é atendido e quais rotas continuam válidas.",
+    "estados": "mapa → implantação → cálculo de acesso → alocação → cobertura medida",
+    "processar": "Construir o conjunto de locais alcançáveis. Atribuir cada demanda no máximo uma vez, respeitando capacidade. Não somar áreas que se sobrepõem.",
+    "retorno": "Recalcular a cobertura a cada obra ou interdição. Preservar as decisões de zoneamento existentes e o tempo restante de obras em andamento.",
+    "teste": "Dois centros cobrem 50 e 40 pessoas com 20 em comum. Há no máximo 70 pessoas distintas cobertas, antes de considerar falta de vagas."
+  }
+}

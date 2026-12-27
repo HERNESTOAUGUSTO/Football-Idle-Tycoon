@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economia e ritmo · Central Hospital Tycoon</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#173b38;font:16px/1.5 "Segoe UI",Arial,sans-serif}
+header{background:#123e37;color:white}
+.wrap{max-width:1250px;margin:auto;padding:0 clamp(17px,4vw,58px)}
+header .wrap{padding-top:29px;padding-bottom:31px}h1,h2,h3,p{margin:0}h1,h2{letter-spacing:-.04em;line-height:1.1}
+h1{font-size:clamp(33px,4vw,55px);margin:12px 0 13px}h2{font-size:clamp(24px,2.5vw,34px);margin:0 0 9px}h3{font-size:20px;line-height:1.24}
+small,.small{font-size:13px}.tag{color:#216456;text-transform:uppercase;font-size:12px;letter-spacing:1.4px;font-weight:700}
+header .tag{color:#c1e4ae}header p{color:#d9e9e4;max-width:840px;font-size:17px}
+main{padding:24px 0}a{color:#1b594c;text-underline-offset:3px}button,input,select{background:white;padding:10px 13px;font:inherit;color:inherit;border:1px solid #b6c6bf;border-radius:6px;min-width:0;max-width:100%}
+button{cursor:pointer;font-weight:600;font-size:15px}button:hover{background:#e7efe5}
+button[aria-pressed=true]{color:white;background:#1d564a;border-color:#1d564a}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #df7634;outline-offset:2px}
+nav,.flex{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.stage{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(260px,1fr);gap:26px;margin:19px 0 29px;align-items:center}
+.stage>div,.stage>aside{min-width:0}summary b{overflow-wrap:anywhere}#visual{background:#fffefa;border:1px solid #d9dfd6;border-radius:12px;overflow:hidden}
+svg{width:100%;height:auto;display:block}
+aside p{margin-top:13px}aside h2{margin-top:6px}#impacto{border-left:3px solid #bf5a30;padding-left:14px;color:#763f28}
+#foco{margin-top:17px;color:#144f46}
+section{border-top:1px solid #cad4ca;padding:24px 0 19px}
+.controls{display:grid;grid-template-columns:1.45fr 1fr 1fr auto;gap:12px;align-items:end;margin:20px 0}
+label{display:grid;gap:5px;font-size:13px;font-weight:650;min-width:0}
+input,select{font-size:15px;font-weight:400;width:100%;height:46px}
+#limpar{height:46px}#resultado{font-size:14px;color:#455e58;margin-bottom:12px}
+#lista{background:#fffefa;border-radius:10px;border:1px solid #d1dcd4}
+details+details{border-top:1px solid #e1e6e0}
+summary{cursor:pointer;padding:15px 18px;display:grid;grid-template-columns:55px 1fr 28% 17% 16px;gap:9px;align-items:center;list-style:none}
+summary::-webkit-details-marker{display:none}summary:after{content:'+';color:#2d695a;font-size:20px}
+details[open]>summary:after{content:'−'}summary:hover,details[open]>summary{background:#e9f1e9}
+summary em{font-style:normal;font-size:13px;font-weight:700;color:#546d65}summary span{font-size:14px;color:#4b6560}
+summary strong{text-align:right;color:#893f22}details>div{padding:14px 26px 19px 82px}details p{margin:6px 0}details .tag{font-size:11px}
+.ritmo{display:grid;grid-template-columns:1fr 1fr;gap:26px;padding:15px 0}.ritmo p{margin-top:10px}
+footer{padding:0 0 48px}footer p{margin:15px 0;color:#48665f}.alert{background:#eee8d6;padding:18px;margin-top:14px;border-radius:8px}
+@media(max-width:900px){.stage{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr}.ritmo{grid-template-columns:1fr}}
+@media(max-width:650px){#visual{overflow:auto}svg{min-width:745px}summary{grid-template-columns:32px minmax(0,1fr) minmax(0,85px) 11px;padding:11px;gap:6px;font-size:14px}summary span{display:none}summary strong{font-size:13px}details>div{padding:10px 16px}button{font-size:13px;padding:9px}input,select{font-size:14px;padding:5px}.controls{grid-template-columns:1fr}#mapnotice{display:block}}
+@media(min-width:651px){#mapnotice{display:none}}
+@media print{nav,button,.controls{display:none}header{color:#123e37;background:white}header p,header .tag{color:#133e36}.stage{display:block}details{break-inside:avoid}}
+</style></head>
+<body>
+<header><div class="wrap">
+<div class="tag">Central Hospital Tycoon &nbsp; / &nbsp; Estudo de campo</div>
+<h1>Onde a gestão é interrompida?</h1>
+<p>Uma partida observada, 20 preços em reais e 48 registros no total. Explore as posições e compare o que a tela oferecia com o que foi possível confirmar.</p>
+</div></header>
+<div class="wrap">
+<main>
+<nav id="abas" aria-label="Situações de uso"></nav>
+<div class="stage"><div>
+<div id="visual" tabindex="0" aria-label="Esquema da tela"></div>
+<p id="mapnotice" class="small">Deslize o esquema para ver a largura completa.</p></div>
+<aside><div id="rotulo" class="tag"></div><h2 id="titulo"></h2><p id="texto"></p><p id="impacto"></p><button id="foco">Ver registros ligados à tela</button></aside>
+</div>
+<section id="inventario">
+<h2>Inventário da partida</h2>
+<p>Abra uma linha para conferir o benefício, a localização, a evidência e o limite do que se sabe.</p>
+<div class="controls">
+<label>Buscar oferta ou palavra<input id="busca" type="search" placeholder="Ex.: gerente, retorno, O06"></label>
+<label>Natureza<select id="tipo"><option value="">Todas</option></select></label>
+<label>Recorte<select id="recorte"><option value="">Todos os registros</option><option value="reais">Preços em reais</option><option value="virtual">Trocas com gemas</option><option value="video">Benefícios por vídeo</option><option value="mapa">Mapa de gestão</option><option value="volta">Retorno ao jogo</option><option value="ritmo">Interrupções e desvios</option></select></label>
+<button id="limpar">Limpar</button>
+</div>
+<div id="resultado" role="status"></div>
+<div id="lista"></div>
+</section>
+<section>
+<h2>O que a equipe deve medir</h2>
+<div class="ritmo">
+<div><h3>Quando o controle voltou?</h3><p>Uma oferta pode fechar no segundo 20, e a escala que a pessoa editava só voltar a responder no segundo 23. Contar também a recuperação. Se duas janelas se sobrepõem, registrar as duas ocorrências e medir a união dos intervalos.</p></div>
+<div><h3>Quanto o estúdio recebeu?</h3><p>Nenhuma compra real foi feita. Os valores vieram da interface da versão 1.4.62. Vendas, preço efetivamente pago, taxas, conversão, receita publicitária e lucro do estúdio são desconhecidos.</p></div>
+</div>
+<div class="alert"><b>Meta da nova experiência</b> · O mundo continua em 3D durante a gestão. Consultar um produto deve ser uma escolha explícita. Fechar, receber um prêmio e recuperar a partida não podem disparar outra oferta.</div>
+</section>
+</main>
+<footer><div class="flex"><a href="https://github.com/HERNESTOAUGUSTO/Central-Hospital-Tycoon/blob/main/economia-real/TELAS.md">Mapa comentado</a> · <a href="https://github.com/HERNESTOAUGUSTO/Central-Hospital-Tycoon/blob/main/economia-real/RITMO.md">Teste contra interrupções</a> · <a href="https://github.com/HERNESTOAUGUSTO/Central-Hospital-Tycoon/blob/main/idle/MONETIZACAO.md">Adaptação para novos temas</a></div><p class="small">Consulta offline com esquemas originais de documentação. Os links externos de leitura exigem internet. Não há anúncios, compras ou rastreamento nesta página.</p></footer>
+</div>
+<script>
+const registros=/*DADOS*/,tipos=/*TIPOS*/,figuras=/*FIGURAS*/;
+const $=id=>document.getElementById(id);
+const descricoes=[
+ ['Gestão observada','Na referência','A oferta divide espaço com o trabalho','No alto convivem saldos, incentivos e contagem. As laterais misturam tarefas do hospital e ações comerciais. O toque no helicóptero abriu uma oferta de investidor.','Ao tentar fechar a faixa inferior, o painel de compra premium apareceu em uma das tentativas.','mapa'],
+ ['Retorno observado','Na referência','Duas etapas até o mapa','Primeiro veio o ganho acumulado, com multiplicadores, remoção de anúncios e gerente. Depois, o calendário diário.','O cartão do primeiro dia dizia gemas. Ao tocar, o saldo de energia subiu de 26 para 36 e as gemas permaneceram em zero.','volta'],
+ ['Loja','Na referência','Onde os preços ficam visíveis','A loja usava uma coluna longa. Pacotes com benefício e preço apareciam antes dos lotes que permitiam comparar o custo das gemas.','A opção mensal de remoção de anúncios estava R$ 28 acima da compra única. A equivalência dos benefícios ainda é desconhecida.','reais'],
+ ['Vídeos e intervalos','Na referência','O que disparou a publicidade?','A pessoa pode abrir um painel para dobrar renda. Em outra sequência, a publicidade apareceu sobre o trabalho sem que um vídeo fosse solicitado.','Registrar quem iniciou a ação. Um clique em fechar não pode ser interpretado como interesse numa compra.','video'],
+ ['Direção proposta','Para os jogos próprios','O mundo fica no centro','A câmera mostra o trabalho e o entorno. A ação contextual aparece só com o objeto selecionado. Os avisos podem esperar pela consulta.','O teste é concluir um turno sem interrupção comercial, sem perder uma edição e sem precisar acertar um botão durante a rolagem.','ritmo']
+];
+const abas=$('abas');
+let estado=0;
+function selecionar(i){
+ estado=i;
+ const [nome,rotulo,titulo,corpo,impacto]=descricoes[i];
+ $('visual').innerHTML=figuras[i];$('rotulo').textContent=rotulo;$('titulo').textContent=titulo;$('texto').textContent=corpo;$('impacto').textContent=impacto;
+ $('foco').textContent=i===4?'Revisar pontos de interrupção':i===2?'Conferir preços em reais':i===3?'Consultar benefícios por vídeo':'Ver registros ligados à tela';
+ [...abas.children].forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)));
+}
+descricoes.forEach((d,i)=>{const b=document.createElement('button');b.textContent=d[0];b.onclick=()=>selecionar(i);abas.append(b)});
+for(const [id,nome] of tipos)$('tipo').add(new Option(nome,id));
+const normal=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const preco=o=>o.unidade==='centavos_BRL'?'R$ '+(o.valor/100).toFixed(2).replace('.',','):o.valor!==null?o.valor+' '+o.unidade:'—';
+function mostrar(o,chave){
+ const i=Number(o.id.slice(1));
+ switch(chave){
+ case 'reais':return o.unidade==='centavos_BRL';
+ case 'virtual':return o.grupo==='troca';
+ case 'video':return o.grupo==='video';
+ case 'mapa':return [4,5,6,7,8,9,28,29,30,31,32,33,34,36,37,38,41,44,46,47,48].includes(i);
+ case 'volta':return [4,5,6,7,8,9,27,35,39,40].includes(i);
+ case 'ritmo':return [29,36,37,38,39,40,42,43,48].includes(i);
+ default:return true;
+ }
+}
+function elemento(dest,tipo,texto){const e=document.createElement(tipo);e.textContent=texto;dest.appendChild(e);return e}
+function render(){
+ const busca=normal($('busca').value).trim(),tipo=$('tipo').value,recorte=$('recorte').value;
+ const lista=registros.filter(r=>(!tipo||r.grupo===tipo)&&mostrar(r,recorte)&&busca.split(/\s+/).every(w=>normal([r.id,r.nome,r.condicao,r.efeito,r.local,r.evidencia,r.ref.join(' '),preco(r)].join(' ')).includes(w)));
+ $('lista').replaceChildren();$('resultado').textContent=lista.length+' de '+registros.length+' registros · '+lista.filter(o=>o.unidade==='centavos_BRL').length+' com preço em reais';
+ if(!lista.length){elemento($('lista'),'p','Nenhum item para esta combinação. Use Limpar para recomeçar.').style.padding='15px'}
+ for(const o of lista){
+  const d=elemento($('lista'),'details',''),s=elemento(d,'summary','');
+  elemento(s,'em',o.id);elemento(s,'b',o.nome);elemento(s,'span',o.condicao);elemento(s,'strong',preco(o));
+  const div=elemento(d,'div','');elemento(div,'p',o.local).className='tag';
+  elemento(div,'p',o.condicao+' · '+o.efeito);elemento(div,'p',o.evidencia);elemento(div,'p','Diário de campo · '+o.ref.join(' / ')).className='small'
+ }
+}
+function limpar(novo=''){$('busca').value='';$('tipo').value='';$('recorte').value=novo;render()}
+$('foco').onclick=()=>{limpar(descricoes[estado][5]);$('inventario').scrollIntoView()};
+$('limpar').onclick=()=>limpar();
+$('busca').oninput=render;$('tipo').onchange=render;$('recorte').onchange=render;selecionar(0);render();
+</script>
+</body></html>

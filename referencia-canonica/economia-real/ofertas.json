@@ -1,0 +1,695 @@
+[
+  {
+    "id": "O01",
+    "nome": "Pacote inicial",
+    "grupo": "produto",
+    "valor": 8399,
+    "unidade": "centavos_BRL",
+    "condicao": "oferta",
+    "efeito": "800 de energia, 550 gemas e 10 bilhões em caixa fictício",
+    "local": "Loja · topo central",
+    "evidencia": "Texto da oferta. Ícones sobre parte dos números.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O02",
+    "nome": "Pacote de lucro",
+    "grupo": "produto",
+    "valor": 8299,
+    "unidade": "centavos_BRL",
+    "condicao": "vitalício anunciado",
+    "efeito": "+150% de renda/min",
+    "local": "Loja · após oferta gratuita",
+    "evidencia": "Selo −30%. Base de comparação e acúmulo desconhecidos.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O03",
+    "nome": "Pacote de saúde",
+    "grupo": "produto",
+    "valor": 15999,
+    "unidade": "centavos_BRL",
+    "condicao": "oferta",
+    "efeito": "Remoção de anúncios, gerente e dez horas offline",
+    "local": "Loja · abaixo do pacote de lucro",
+    "evidencia": "Selo −30%. Não se verificou equivalência entre licenças.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O04",
+    "nome": "Remover anúncios",
+    "grupo": "plano",
+    "valor": 6799,
+    "unidade": "centavos_BRL",
+    "condicao": "semanal",
+    "efeito": "Benefícios sem assistir a publicidade",
+    "local": "Loja e tela premium · primeira opção",
+    "evidencia": "Periodicidade exibida. Renovação não conferida.",
+    "ref": [
+      "E07",
+      "E14"
+    ]
+  },
+  {
+    "id": "O05",
+    "nome": "Remover anúncios",
+    "grupo": "plano",
+    "valor": 10499,
+    "unidade": "centavos_BRL",
+    "condicao": "mensal",
+    "efeito": "Benefícios sem assistir a publicidade",
+    "local": "Loja e tela premium · segunda opção",
+    "evidencia": "Periodicidade exibida. Renovação não conferida.",
+    "ref": [
+      "E07",
+      "E14"
+    ]
+  },
+  {
+    "id": "O06",
+    "nome": "Remover anúncios",
+    "grupo": "plano",
+    "valor": 7699,
+    "unidade": "centavos_BRL",
+    "condicao": "compra única",
+    "efeito": "Benefícios sem assistir a publicidade",
+    "local": "Loja e tela premium · terceira opção",
+    "evidencia": "O alcance sobre cada tipo de anúncio não foi testado.",
+    "ref": [
+      "E07",
+      "E14"
+    ]
+  },
+  {
+    "id": "O07",
+    "nome": "Gerente hospitalar",
+    "grupo": "plano",
+    "valor": 3799,
+    "unidade": "centavos_BRL",
+    "condicao": "semanal",
+    "efeito": "Dez horas de renda offline na loja",
+    "local": "Loja · primeiro preço do gerente",
+    "evidencia": "O retorno menciona duas horas. Relação entre as ofertas não confirmada.",
+    "ref": [
+      "E07",
+      "E18"
+    ]
+  },
+  {
+    "id": "O08",
+    "nome": "Gerente hospitalar",
+    "grupo": "plano",
+    "valor": 5699,
+    "unidade": "centavos_BRL",
+    "condicao": "mensal",
+    "efeito": "Dez horas de renda offline na loja",
+    "local": "Loja · segundo preço do gerente",
+    "evidencia": "Não se confirmou renovação ou limite efetivo.",
+    "ref": [
+      "E07",
+      "E18"
+    ]
+  },
+  {
+    "id": "O09",
+    "nome": "Gerente hospitalar",
+    "grupo": "plano",
+    "valor": 11999,
+    "unidade": "centavos_BRL",
+    "condicao": "compra única",
+    "efeito": "Dez horas de renda offline na loja",
+    "local": "Loja · terceiro preço do gerente",
+    "evidencia": "Duração do benefício em jogo não testada.",
+    "ref": [
+      "E07",
+      "E18"
+    ]
+  },
+  {
+    "id": "O10",
+    "nome": "Profissional Liam",
+    "grupo": "profissional",
+    "valor": 4299,
+    "unidade": "centavos_BRL",
+    "condicao": "individual",
+    "efeito": "+50% de renda/min",
+    "local": "Loja · primeira linha da equipe",
+    "evidencia": "Escopo do bônus e combinação com outros não confirmados.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O11",
+    "nome": "Profissional Harper",
+    "grupo": "profissional",
+    "valor": 4299,
+    "unidade": "centavos_BRL",
+    "condicao": "individual",
+    "efeito": "+50% de renda/min",
+    "local": "Loja · segunda linha da equipe",
+    "evidencia": "Escopo do bônus e combinação com outros não confirmados.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O12",
+    "nome": "Profissional Emma",
+    "grupo": "profissional",
+    "valor": 4299,
+    "unidade": "centavos_BRL",
+    "condicao": "individual",
+    "efeito": "+50% de renda/min",
+    "local": "Loja · terceira linha da equipe",
+    "evidencia": "Escopo do bônus e combinação com outros não confirmados.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O13",
+    "nome": "Profissional Alexander",
+    "grupo": "profissional",
+    "valor": 8699,
+    "unidade": "centavos_BRL",
+    "condicao": "individual",
+    "efeito": "+100% de renda/min",
+    "local": "Loja · quarta linha da equipe",
+    "evidencia": "Efeito após compra não medido.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O14",
+    "nome": "Profissional Lucas",
+    "grupo": "profissional",
+    "valor": 6499,
+    "unidade": "centavos_BRL",
+    "condicao": "individual",
+    "efeito": "−50% no tempo de tratamento",
+    "local": "Loja · quinta linha da equipe",
+    "evidencia": "Não equivale necessariamente ao dobro de atendimentos concluídos.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O15",
+    "nome": "20 gemas",
+    "grupo": "gemas",
+    "valor": 499,
+    "unidade": "centavos_BRL",
+    "condicao": "lote",
+    "efeito": "20 gemas",
+    "local": "Loja · grade de gemas, linha 1 à esquerda",
+    "evidencia": "Preço do lote exibido.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O16",
+    "nome": "125 gemas",
+    "grupo": "gemas",
+    "valor": 3199,
+    "unidade": "centavos_BRL",
+    "condicao": "lote",
+    "efeito": "125 gemas",
+    "local": "Loja · grade de gemas, linha 1 ao centro",
+    "evidencia": "Preço do lote exibido.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O17",
+    "nome": "300 gemas",
+    "grupo": "gemas",
+    "valor": 7799,
+    "unidade": "centavos_BRL",
+    "condicao": "lote",
+    "efeito": "300 gemas",
+    "local": "Loja · grade de gemas, linha 1 à direita",
+    "evidencia": "Preço do lote exibido.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O18",
+    "nome": "625 gemas",
+    "grupo": "gemas",
+    "valor": 16499,
+    "unidade": "centavos_BRL",
+    "condicao": "lote",
+    "efeito": "625 gemas",
+    "local": "Loja · grade de gemas, linha 2 à esquerda",
+    "evidencia": "Preço do lote exibido.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O19",
+    "nome": "1.625 gemas",
+    "grupo": "gemas",
+    "valor": 42499,
+    "unidade": "centavos_BRL",
+    "condicao": "lote",
+    "efeito": "1.625 gemas",
+    "local": "Loja · grade de gemas, linha 2 ao centro",
+    "evidencia": "Preço do lote exibido.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O20",
+    "nome": "3.500 gemas",
+    "grupo": "gemas",
+    "valor": 90999,
+    "unidade": "centavos_BRL",
+    "condicao": "lote",
+    "efeito": "3.500 gemas",
+    "local": "Loja · grade de gemas, linha 2 à direita",
+    "evidencia": "Preço do lote exibido.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O21",
+    "nome": "Energia pequena",
+    "grupo": "troca",
+    "valor": 10,
+    "unidade": "gemas",
+    "condicao": "gemas",
+    "efeito": "25 de energia",
+    "local": "Loja · energia à esquerda",
+    "evidencia": "Troca exibida. Não acionada.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O22",
+    "nome": "Energia média",
+    "grupo": "troca",
+    "valor": 30,
+    "unidade": "gemas",
+    "condicao": "gemas",
+    "efeito": "100 de energia",
+    "local": "Loja · energia ao centro",
+    "evidencia": "Troca exibida. Não acionada.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O23",
+    "nome": "Energia grande",
+    "grupo": "troca",
+    "valor": 80,
+    "unidade": "gemas",
+    "condicao": "gemas",
+    "efeito": "250 de energia",
+    "local": "Loja · energia à direita",
+    "evidencia": "Troca exibida. Não acionada.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O24",
+    "nome": "Kit básico",
+    "grupo": "troca",
+    "valor": 10,
+    "unidade": "gemas",
+    "condicao": "gemas",
+    "efeito": "Um kit básico",
+    "local": "Loja · kits acima à direita",
+    "evidencia": "Conteúdo e distribuição não verificados.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O25",
+    "nome": "Kit VIP",
+    "grupo": "troca",
+    "valor": 50,
+    "unidade": "gemas",
+    "condicao": "gemas",
+    "efeito": "Um kit VIP",
+    "local": "Loja · kits abaixo à esquerda",
+    "evidencia": "Conteúdo e distribuição não verificados.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O26",
+    "nome": "Kit mega",
+    "grupo": "troca",
+    "valor": 100,
+    "unidade": "gemas",
+    "condicao": "gemas",
+    "efeito": "Um kit mega",
+    "local": "Loja · kits abaixo à direita",
+    "evidencia": "Conteúdo e distribuição não verificados.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O27",
+    "nome": "Triplicar o retorno",
+    "grupo": "troca",
+    "valor": 20,
+    "unidade": "gemas",
+    "condicao": "gemas",
+    "efeito": "Renda de ausência ×3",
+    "local": "Retorno · acima à direita",
+    "evidencia": "Recebimento normal usado na pesquisa.",
+    "ref": [
+      "E18",
+      "E21"
+    ]
+  },
+  {
+    "id": "O28",
+    "nome": "Energia grátis",
+    "grupo": "gratuito",
+    "valor": null,
+    "unidade": null,
+    "condicao": "gratuito anunciado",
+    "efeito": "10 de energia",
+    "local": "Mapa no alto à esquerda e segunda faixa da loja",
+    "evidencia": "Sem confirmação de vídeo, prazo ou concessão.",
+    "ref": [
+      "E07"
+    ]
+  },
+  {
+    "id": "O29",
+    "nome": "Mini kit",
+    "grupo": "gratuito",
+    "valor": null,
+    "unidade": null,
+    "condicao": "abertura anunciada",
+    "efeito": "Opção de abrir kit",
+    "local": "Loja · kits acima à esquerda e atalho inferior esquerdo no mapa",
+    "evidencia": "O atalho levou a uma tela azul. Sem prova de vínculo causal ou de prêmio.",
+    "ref": [
+      "E07",
+      "E08"
+    ]
+  },
+  {
+    "id": "O30",
+    "nome": "Multiplicador temporário",
+    "grupo": "video",
+    "valor": 1,
+    "unidade": "vídeo",
+    "condicao": "vídeo",
+    "efeito": "Renda ×2 por mais 30 minutos",
+    "local": "Mapa · ×2 inferior direito, botão de vídeo no painel",
+    "evidencia": "Tempo e multiplicador anunciados. Não ativados.",
+    "ref": [
+      "E08"
+    ]
+  },
+  {
+    "id": "O31",
+    "nome": "Recompensa acumulada",
+    "grupo": "video",
+    "valor": 5,
+    "unidade": "vídeos",
+    "condicao": "vídeos",
+    "efeito": "30 gemas ao completar cinco anúncios",
+    "local": "Painel ×2 · cinco marcas abaixo do multiplicador",
+    "evidencia": "Limiar mostrado. Não supor seis gemas resgatáveis por vídeo.",
+    "ref": [
+      "E08"
+    ]
+  },
+  {
+    "id": "O32",
+    "nome": "Trazer visitantes",
+    "grupo": "video",
+    "valor": 1,
+    "unidade": "vídeo",
+    "condicao": "vídeo",
+    "efeito": "Ônibus com 30 pessoas",
+    "local": "Ícone lateral direito, janela central",
+    "evidencia": "Recusado. Sem medição de chegadas ou renda adicional.",
+    "ref": [
+      "E11"
+    ]
+  },
+  {
+    "id": "O33",
+    "nome": "Reforço de equipe",
+    "grupo": "video",
+    "valor": 1,
+    "unidade": "vídeo",
+    "condicao": "vídeo",
+    "efeito": "Aceleração anunciada com indicação de 44 segundos",
+    "local": "Ícone lateral direito, janela central",
+    "evidencia": "Recusado. Não ficou claro se 44 s era prazo ou duração.",
+    "ref": [
+      "E11"
+    ]
+  },
+  {
+    "id": "O34",
+    "nome": "Oferta de investidor",
+    "grupo": "video",
+    "valor": 1,
+    "unidade": "vídeo",
+    "condicao": "vídeo",
+    "efeito": "9,85 mil em caixa fictício na ocasião, prestígio ×1",
+    "local": "Helicóptero no mapa e retrato central",
+    "evidencia": "Recusada. Condições de empréstimo e regra de escala não confirmadas.",
+    "ref": [
+      "E15"
+    ]
+  },
+  {
+    "id": "O35",
+    "nome": "Dobrar o retorno",
+    "grupo": "video",
+    "valor": 1,
+    "unidade": "vídeo",
+    "condicao": "vídeo",
+    "efeito": "Renda de ausência ×2",
+    "local": "Retorno · acima à esquerda",
+    "evidencia": "Não ativado. A opção comum estava disponível abaixo.",
+    "ref": [
+      "E18"
+    ]
+  },
+  {
+    "id": "O36",
+    "nome": "Intervalo automático",
+    "grupo": "interrupcao",
+    "valor": null,
+    "unidade": null,
+    "condicao": "exposição imposta",
+    "efeito": "Contagem, anúncio em tela cheia e, em alguns retornos, oferta premium",
+    "local": "Topo central e camada sobre o jogo",
+    "evidencia": "O anúncio ocorreu sem adesão a vídeo opcional. Receita por impressão desconhecida.",
+    "ref": [
+      "E06",
+      "E18",
+      "E20",
+      "E26"
+    ]
+  },
+  {
+    "id": "O37",
+    "nome": "Faixa persistente",
+    "grupo": "interrupcao",
+    "valor": null,
+    "unidade": null,
+    "condicao": "atalho comercial",
+    "efeito": "Ao tocar no X, abriram-se planos de remoção",
+    "local": "Base central, X no lado direito da faixa",
+    "evidencia": "A faixa parecia vazia. Não há comprovação de banner pago ou impressão monetizada.",
+    "ref": [
+      "E14"
+    ]
+  },
+  {
+    "id": "O38",
+    "nome": "Benefício do intervalo",
+    "grupo": "interrupcao",
+    "valor": null,
+    "unidade": null,
+    "condicao": "valor indicado",
+    "efeito": "Contagem com botão de parada e valor anunciado",
+    "local": "Acima do setor, centro superior",
+    "evidencia": "Sem confirmação do crédito ou do resultado do botão de parada.",
+    "ref": [
+      "E20",
+      "E26"
+    ]
+  },
+  {
+    "id": "O39",
+    "nome": "Retorno comum",
+    "grupo": "retencao",
+    "valor": null,
+    "unidade": null,
+    "condicao": "sem multiplicador",
+    "efeito": "Limite de 30 min de renda sem melhoria",
+    "local": "Painel de boas-vindas · continuar na base",
+    "evidencia": "1, 2 e 30 min de crédito observados em retornos distintos. Ver E21 sobre a penalidade indicada.",
+    "ref": [
+      "E18",
+      "E21"
+    ]
+  },
+  {
+    "id": "O40",
+    "nome": "Calendário diário",
+    "grupo": "retencao",
+    "valor": null,
+    "unidade": null,
+    "condicao": "dia disponível",
+    "efeito": "Cartões com 10, 15, 20, 25, 30 e 35",
+    "local": "Após o retorno · duas colunas centrais",
+    "evidencia": "Primeiro cartão rendeu 10 de energia e zero gemas. Outros prêmios não testados.",
+    "ref": [
+      "E18"
+    ]
+  },
+  {
+    "id": "O41",
+    "nome": "Gerentes de departamento",
+    "grupo": "retencao",
+    "valor": null,
+    "unidade": null,
+    "condicao": "kits sugeridos",
+    "efeito": "Redução de custo de melhorias",
+    "local": "Atalho direito, grade central e chamada inferior",
+    "evidencia": "Doze cartões visíveis. Relação exata com gerente offline e probabilidades desconhecidas.",
+    "ref": [
+      "E11"
+    ]
+  },
+  {
+    "id": "O42",
+    "nome": "Pedido de avaliação",
+    "grupo": "interrupcao",
+    "valor": null,
+    "unidade": null,
+    "condicao": "sem preço",
+    "efeito": "Estrelas e opções de enviar, adiar ou dispensar",
+    "local": "Janela central após construir odontologia",
+    "evidencia": "Adiado em duas cidades. Não foi enviada nota. Receita direta não demonstrada.",
+    "ref": [
+      "E10",
+      "E30"
+    ]
+  },
+  {
+    "id": "O43",
+    "nome": "Preferência de anúncios",
+    "grupo": "preferencia",
+    "valor": null,
+    "unidade": null,
+    "condicao": "escolha inicial",
+    "efeito": "Escolher personalização e continuar",
+    "local": "Primeira entrada · botões lado a lado",
+    "evidencia": "Recusar permitiu jogar. Anúncios continuaram aparecendo.",
+    "ref": [
+      "E01"
+    ]
+  },
+  {
+    "id": "O44",
+    "nome": "Apoio temporário inicial",
+    "grupo": "simulacao",
+    "valor": null,
+    "unidade": null,
+    "condicao": "objetivos internos",
+    "efeito": "Aporte periódico com metas de aumento",
+    "local": "Faixa superior sobre o mapa",
+    "evidencia": "Recurso do hospital dentro da partida. Não é preço em reais nem receita do estúdio.",
+    "ref": [
+      "E04",
+      "E05"
+    ]
+  },
+  {
+    "id": "O45",
+    "nome": "Publicidade do estacionamento",
+    "grupo": "simulacao",
+    "valor": null,
+    "unidade": null,
+    "condicao": "caixa fictício",
+    "efeito": "Aumentar o fluxo previsto de carros",
+    "local": "Estacionamento · segundo controle verde",
+    "evidencia": "Foi comprada com o caixa da operação. Não é anúncio de terceiros.",
+    "ref": [
+      "E04",
+      "E12",
+      "E13"
+    ]
+  },
+  {
+    "id": "O46",
+    "nome": "Atendimento especial",
+    "grupo": "simulacao",
+    "valor": 3,
+    "unidade": "energia",
+    "condicao": "energia",
+    "efeito": "Tentativa cronometrada e opção de combinação",
+    "local": "Departamento · ícones acima e seleção central",
+    "evidencia": "Uma tentativa gastou 3 sem prêmio. A alternativa mostrou reforços sem preço confirmado. Excluída do nosso jogo.",
+    "ref": [
+      "E13",
+      "E14"
+    ]
+  },
+  {
+    "id": "O47",
+    "nome": "Despacho de ambulância",
+    "grupo": "simulacao",
+    "valor": 10,
+    "unidade": "energia",
+    "condicao": "energia",
+    "efeito": "Uma missão no mapa de ocorrência",
+    "local": "Emergência · custo junto à seleção de veículo",
+    "evidencia": "Uma missão custou 10 e rendeu 18,3 mil e 12 XP. Não confundir com compra real.",
+    "ref": [
+      "E16",
+      "E19"
+    ]
+  },
+  {
+    "id": "O48",
+    "nome": "Recompensa de tarefa",
+    "grupo": "simulacao",
+    "valor": null,
+    "unidade": null,
+    "condicao": "resgate no quadro",
+    "efeito": "Caixa fictício e energia conforme meta",
+    "local": "Prancheta à direita, linha verde na lista central",
+    "evidencia": "A coleta alterou progresso. O valor em caixa variou e uma diferença de energia ficou sem explicação.",
+    "ref": [
+      "E03",
+      "E24",
+      "E27"
+    ]
+  }
+]

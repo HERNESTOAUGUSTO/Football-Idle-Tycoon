@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlas Idle · 60 conceitos de gestão</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#182f2c;font:16px/1.5 "Segoe UI",Arial,sans-serif}
+button,select,input{font:inherit;color:inherit;border:1px solid #bfcac4;background:white;padding:10px 13px;border-radius:8px;min-width:0}
+button,select{cursor:pointer}button{font-weight:600}button:hover{background:#e8f0e9}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ed9847;outline-offset:3px}
+a{color:#166357;text-underline-offset:3px}h1,h2,h3,p{margin:0}
+main,header>div,footer>div{max-width:1330px;margin:auto;padding:0 42px}
+header{background:#103e36;color:#fffef5}header>div{position:relative;overflow:hidden;padding-top:26px;padding-bottom:38px}
+.brand,.flex,.top,.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.brand{font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:700;color:#c5edaa}.brand svg{width:29px}.hero{position:relative;z-index:1;width:72%}
+h1{font-size:clamp(36px,4.3vw,64px);line-height:1.06;letter-spacing:-.05em;margin:28px 0 12px;font-weight:650}
+header p{color:#daebe2;max-width:660px;font-size:17px}
+.feature{position:absolute;width:37%;right:0;top:0;height:100%}
+nav{display:flex;gap:8px;margin:24px 0 19px;flex-wrap:wrap}
+nav button{border-radius:22px;font-size:14px;background:transparent;padding:8px 15px}
+button[aria-pressed=true],.dark{background:#133e36;color:white;border-color:#133e36}.dark:hover,button[aria-pressed=true]:hover{background:#245b51}
+button:disabled{opacity:.55;cursor:default}
+.search{display:grid;grid-template-columns:1.6fr 1.05fr .85fr .8fr auto;gap:12px;align-items:end}
+label{display:grid;gap:5px;font-size:13px;font-weight:650}input,select{width:100%;font-weight:400;font-size:15px;height:45px}
+#clear{height:45px}.top{justify-content:space-between;margin:22px 0 14px}.top h2{font-size:21px;letter-spacing:-.5px}.sub{font-size:14px;color:#51685f}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+article{position:relative;background:#fffefa;padding:20px 21px 16px;border-radius:14px;border:1px solid #d7dfd8;display:flex;flex-direction:column;gap:12px;min-width:0}
+article.active{outline:2px solid #1c725d;outline-offset:-2px}
+article .head{display:flex;align-items:center;gap:11px}
+.icon{background:var(--tint);color:var(--ink);display:grid;place-items:center;width:46px;height:46px;flex:none;border-radius:12px}.icon svg{width:29px;height:29px}
+.meta{display:grid;font-size:13px;color:#53645f;gap:2px}.meta b{color:var(--ink);font-size:11px;text-transform:uppercase;letter-spacing:1px}
+h3{font-size:24px;line-height:1.16;letter-spacing:-.8px}
+.path{color:#4c655d;font-size:14px;line-height:1.55}.question{font-size:16px;font-weight:550;line-height:1.48}
+.actions{border-top:1px solid #e1e6df;justify-content:space-between;margin-top:auto;padding-top:12px;gap:7px}
+.actions button{font-size:14px;padding:7px 11px}.text{border:0;padding:6px 1px!important;background:transparent;color:#145e4f}.text:hover{text-decoration:underline;background:transparent}
+.kicker{display:block;font-size:11px;letter-spacing:1.3px;text-transform:uppercase;color:#566a61;font-weight:700;margin-bottom:5px}
+#tray{position:sticky;bottom:12px;color:white;background:#103e36;padding:14px 20px;margin:20px 0;box-shadow:0 7px 25px #001f1729;border-radius:13px;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+[hidden]{display:none!important}#tray button{font-size:14px;color:#123830;background:#c8efac;border:0}#tray .reset{color:white;background:transparent}
+dialog{border:0;border-radius:16px;background:#f6f5ef;color:inherit;padding:22px;width:min(760px,95vw);max-height:91vh;overflow:auto}
+dialog.wide{width:min(1260px,96vw)}dialog::backdrop{background:#0a211acc}
+dialog .top{margin:0 0 14px}
+dl{margin:0}dt{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--ink);margin:14px 0 4px}
+dd{margin:0}dd a{margin-right:12px;overflow-wrap:anywhere}#body .grid{grid-template-columns:repeat(var(--cols),minmax(0,1fr))}
+footer{margin:32px 0 74px}footer>div{font-size:14px;color:#465e57}
+.warning{padding:30px;grid-column:1/-1;border:1px dashed #9ead9f;border-radius:12px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.search{grid-template-columns:1fr 1fr}.search label:first-child{grid-column:1/-1}.feature{opacity:.4}.hero{width:90%}#body .grid{grid-template-columns:1fr}}
+@media(max-width:640px){main,header>div,footer>div{padding-left:17px;padding-right:17px}header>div{padding-bottom:25px}.hero{width:100%}.feature{display:none}.grid{grid-template-columns:1fr}.top h2{font-size:19px}nav button{padding:7px 12px}.search{gap:9px}.search select{padding:7px;font-size:14px}#tray{bottom:3px;padding:11px}.actions{flex-wrap:wrap}dialog{padding:12px}.wide .top{position:sticky;top:-12px;background:#f6f5ef;z-index:4;padding:8px 0}}
+@media print{header,.actions,#tray,nav,.search,.top button,footer{display:none!important}body:has(dialog[open]) main{display:none}dialog[open]{position:static;max-height:none;width:100%;overflow:visible}article{break-inside:avoid}.grid,#body .grid{display:block}article{margin:0 0 16px}}
+</style>
+</head>
+<body>
+<header><div>
+<div class="hero"><div class="brand"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3"><path d="M3 9 16 2l13 7-13 7zM3 16l13 7 13-7M3 23l13 7 13-7"/></svg>Receita de bolo · Gestão idle</div>
+<h1>Atlas de temas</h1><p>/*TOTAL*/ ideias para testar. Escolha até três e compare o que o jogador decide, o que pode delegar e o que muda quando o negócio cresce.</p></div>
+<svg class="feature" viewBox="0 0 450 235" aria-hidden="true">
+<defs><g id="tile"><path d="M0 0 42 21 0 42-42 21Z" fill="currentColor"/><path d="M-42 21 0 42V56L-42 35Z" fill="currentColor" opacity=".58"/><path d="M42 21 0 42V56L42 35Z" fill="currentColor" opacity=".79"/></g></defs>
+<g fill="none" stroke="#d4f3ca" opacity=".18"><path d="M10 180 340 15M55 202 385 37M100 224 430 59M150 245 480 80M10 59 350 229M55 37 395 207M100 15 440 185M145 -7 485 163"/></g>
+<g color="#58988a"><use href="#tile" x="231" y="32"/><use href="#tile" x="143" y="76"/><use href="#tile" x="319" y="76"/><use href="#tile" x="99" y="98"/><use href="#tile" x="363" y="98"/></g>
+<g color="#8dcabb"><use href="#tile" x="187" y="54"/><use href="#tile" x="275" y="54"/><use href="#tile" x="143" y="120"/><use href="#tile" x="319" y="120"/><use href="#tile" x="231" y="164"/></g>
+<g color="#bfd994"><use href="#tile" x="187" y="142"/><use href="#tile" x="187" y="126"/><use href="#tile" x="275" y="142"/><use href="#tile" x="275" y="126"/><use href="#tile" x="275" y="110"/></g>
+<g color="#f7b970"><use href="#tile" x="231" y="120"/><use href="#tile" x="231" y="104"/><use href="#tile" x="231" y="88"/><use href="#tile" x="231" y="72"/><use href="#tile" x="231" y="56"/><use href="#tile" x="231" y="40"/><use href="#tile" x="231" y="24"/></g>
+</svg></div></header>
+<main><nav aria-label="Seleção" id="modes"></nav>
+<div class="search">
+<label>Buscar por tema ou decisão<input type="search" id="q" placeholder="Ex.: aeroporto, fila, estoque"></label>
+<label>Família<select id="familia"></select></label>
+<label>Escopo inicial<select id="escopo"></select></label>
+<label>Origem<select id="origem"></select></label>
+<button id="clear">Limpar filtros</button></div>
+<div class="top"><h2 id="count" aria-live="polite"></h2><span class="sub" id="hint">Ordem das referências · 01 em diante</span></div>
+<div class="grid" id="grid"></div>
+<div hidden id="tray"><span id="picked"></span><div class="flex"><button class="reset" id="empty">Limpar seleção</button><button id="compare">Comparar</button></div></div>
+</main>
+<footer><div>Instrumento de comparação de conceitos. Os jogos devem ser 3D com mundo vivo. O hospital está na ficha H da biblioteca, fora deste atlas. Escopo indica complexidade estimada, não potencial de vendas. As fontes sustentam o tema geral. Os três links de wikis têm fontes alternativas nas fichas. As seleções duram enquanto esta página estiver aberta.</div></footer>
+<dialog id="dialog" aria-labelledby="dlgTitle"><div class="top"><h2 id="dlgTitle">Ficha</h2><div class="flex"><button id="print">Imprimir</button><button id="close" class="dark">Fechar</button></div></div><div id="body"></div></dialog>
+<script>
+/*FUNCOES*/
+const rows=/*DADOS*/;
+const $=id=>document.getElementById(id), normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const icons={
+'Lazer e hospedagem':['#f8e6d3','#8f4d1b','M3 21V7m0 8h26v6H3m26 0v5M3 21v5M7 15v-5h6v5m3 0V9h9q4 0 4 6'],
+'Comércio e restauração':['#e0eed9','#326137','M4 13v14h24V13M2 12l4-7h20l4 7q-3 5-7 1-3 5-7 0-3 5-7 0-4 4-7-1M13 27v-8h6v8'],
+'Educação e criação':['#e8e3f7','#5a458a','M16 9Q10 4 3 6v19q7-2 13 2 6-4 13-2V6q-7-2-13 3v18M7 12h5M20 12h5'],
+'Fantasia e exploração':['#f3e2ed','#884065','M4 28V5h5v5h5V5h4v5h5V5h5v23H4m8 0v-7a4 4 0 0 1 8 0v7'],
+'Produção e natureza':['#e1ebc7','#4d692c','M6 27 23 10M8 25C-3 8 18 7 27 4q1 26-19 21M14 19v-7m0 7h8'],
+'Transporte e logística':['#d9edf6','#245981','M3 8h17v15H3zM20 13h5l5 6v4H20M7 23a3 3 0 1 0 6 0M22 23a3 3 0 1 0 6 0M6 13h9'],
+'Esportes e carreiras':['#f5e9c6','#7a5913','M9 5h14v7q0 9-7 9t-7-9zM9 8H3q0 8 7 8M23 8h6q0 8-7 8M16 21v6m-6 0h12'],
+'Alimentação':['#f8dfd5','#914431','M4 14h24q-1 11-12 11T4 14M11 28h10M11 10q3-2 0-6m9 6q3-2 0-6'],
+'Cidades e território':['#dce6ec','#365568','M3 28h26M5 28V12h9v16M14 28V4h12v24M18 9h4m-4 5h4m-4 5h4m-14-2h3m-3 5h3']
+};
+const selected=new Set(),first=['55','36','43'],modes=['Todos','Primeiros testes','Combinações','Selecionados'];
+let mode=0;
+function button(text,fn,cl=''){let el=document.createElement('button');el.textContent=text;el.className=cl;el.onclick=fn;return el}
+function card(r,full=false){
+const a=document.createElement('article'),[bg,ink,d]=icons[r.familia];a.style.setProperty('--ink',ink);a.style.setProperty('--tint',bg);a.dataset.id=r.id;
+const svg='<svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+d+'"/></svg>';
+a.innerHTML='<div class="head"><span class="icon">'+svg+'</span><div class="meta"><b>'+r.id+' · '+r.escopo+'</b><span>'+r.familia+'</span></div></div><h3>'+r.nome+'</h3><p class="path">'+r.fluxo+'</p><p class="question">'+r.decisao+'</p>';
+if(full){
+const dl=document.createElement('dl');
+for(const [k,v] of [['Conceito',r.conceito],['Automação',r.automatizar],['Expansão',r.expansao],['Cena de demonstração',r.cena],['Métrica da operação',r.metrica],['Evolução em 3D',r.fases.join(' → ')],['Ação visível',r.acao3d],['Vida no entorno',r.entorno],['Teste da operação',r.teste],['Referência',r.origem]]){
+let dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=k;dl.append(dt,dd);
+if(k!=='Referência'){dd.textContent=v;continue}
+if(r.url){for(const [url,title] of [[r.url,r.fonte+(r.alternativa?' · wiki indicada':'')],[r.alternativa,'Fonte alternativa']]){
+if(!url)continue;const link=document.createElement('a');link.textContent=title;link.href=url;link.target='_blank';link.rel='noopener noreferrer';dd.appendChild(link)}}
+else{for(const num of r.conceito.match(/\d+/g)||[]){let src=rows[Number(num)-1];dd.appendChild(button(num+' · '+src.nome,()=>show([src]),'text'))}if(r.id==='58')dd.append(' + gestão hospitalar')}
+}
+a.appendChild(dl);
+const link=document.createElement('a');link.href='https://github.com/HERNESTOAUGUSTO/Central-Hospital-Tycoon/blob/main/'+r.arquivo;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Abrir especificação completa no GitHub';a.appendChild(link);
+}else{
+const div=document.createElement('div');div.className='actions';
+let choose=button('',()=>{selected.has(r.id)?selected.delete(r.id):selected.add(r.id);if(mode===3)render();else refresh()});choose.className='choose';div.append(button('Ver ficha →',()=>show([r]),'text'),choose);a.append(div);
+}
+return a}
+function show(list){
+$('dialog').classList.toggle('wide',list.length>1);$('dlgTitle').textContent=list.length===1?'Ficha de conceito':'Comparação de temas';
+const div=document.createElement('div');div.className='grid';div.style.setProperty('--cols',list.length);div.append(...list.map(r=>card(r,true)));$('body').replaceChildren(div);if(!$('dialog').open)$('dialog').showModal();$('dialog').scrollTop=0;$('close').focus()
+}
+function refresh(){
+for(let a of $('grid').querySelectorAll('article')){let b=a.querySelector('.choose'),on=selected.has(a.dataset.id);b.textContent=on?'✓ Selecionado':'+ Comparar';b.disabled=!on&&selected.size>=3;b.setAttribute('aria-pressed',String(on));a.classList.toggle('active',on)}
+$('tray').hidden=!selected.size;
+$('picked').textContent=selected.size+' de 3 · '+[...selected].join(' / ');
+$('compare').disabled=selected.size<2
+}
+const filters=['familia','escopo','origem'];
+function render(){
+const q=normalize($('q').value).trim();
+const res=resolver(q,rows);const termos=q.split(/\s+/).filter(k=>!ignorar.has(k));
+const items=rows.filter(r=>(mode===0||mode===1&&first.includes(r.id)||mode===2&&r.origem==='Combinação'||mode===3&&selected.has(r.id))&&filters.every(k=>!$(k).value||$(k).value===r[k])&&(res.opcoes.includes(r.id)||termos.every(word=>normalize([r.tema,r.aliases.join(' '),r.id,r.nome,r.familia,r.conceito,r.decisao,r.fluxo,r.automatizar,r.expansao,r.cena,r.metrica,r.fonte].join(' ')).includes(word))));
+if(q&&res.principal)items.sort((a,b)=>Number(b.id===res.principal)-Number(a.id===res.principal));
+$('count').textContent=items.length+(items.length===1?' proposta':' propostas');
+$('hint').textContent=mode===1?'Três hipóteses para a primeira rodada':'Ordem das referências · 01 a 60';
+$('grid').replaceChildren(...items.map(r=>card(r)));if(!items.length)$('grid').innerHTML='<p class="warning">'+(mode===3&&!selected.size?'Selecione propostas em Todos para comparar.':'Nenhum tema encontrado. Limpe os filtros ou tente outra palavra.')+'</p>';
+[...$('modes').children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===mode)));refresh()
+}
+function reset(i=0){mode=i;$('q').value='';filters.forEach(k=>$(k).value='');render()}
+modes.forEach((name,i)=>$('modes').appendChild(button(name,()=>reset(i))));
+filters.forEach(k=>{const el=$(k);el.add(new Option(k==='familia'||k==='origem'?'Todas':'Todos',''));[...new Set(rows.map(r=>r[k]))].sort((a,b)=>a.localeCompare(b,'pt')).forEach(x=>el.add(new Option(x,x)));el.onchange=render});
+$('q').oninput=render;$('clear').onclick=()=>reset();$('empty').onclick=()=>{selected.clear();render()};$('compare').onclick=()=>show([...selected].map(id=>rows[Number(id)-1]));$('close').onclick=()=>$('dialog').close();$('print').onclick=()=>window.print();render();
+</script>
+</body></html>

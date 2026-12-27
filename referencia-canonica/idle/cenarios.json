@@ -1,0 +1,10 @@
+{
+  "preco": 12, "variavel": 2, "fixo": 10,
+  "casos": [
+    {"nome":"Base","demanda":6,"registro":4,"entrega":3,"esperado":20},
+    {"nome":"Marketing","demanda":8,"registro":4,"entrega":3,"esperado":20,"origem":"Base","custo":30,"retorno":null},
+    {"nome":"Mais registros","demanda":6,"registro":6,"entrega":3,"esperado":20,"origem":"Base","custo":40,"retorno":null},
+    {"nome":"Mais entregas","demanda":6,"registro":4,"entrega":5,"esperado":30,"origem":"Base","custo":60,"retorno":6},
+    {"nome":"Ambas","demanda":6,"registro":6,"entrega":5,"esperado":40,"origem":"Mais entregas","custo":40,"retorno":4}
+  ]
+}

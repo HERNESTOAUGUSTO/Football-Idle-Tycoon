@@ -1,0 +1,22 @@
+amostra,segundos,caixa_em_mil,taxa_em_mil_por_minuto,observacao
+mapa_1,0,29.55,9.86,mapa
+mapa_1,30,37.69,9.86,mapa
+mapa_1,60,,,anúncio automático
+mapa_1,90,,,anúncio automático
+mapa_1,120,,,anúncio automático
+mapa_2,0,65.40,9.86,mapa após retorno e painel diário
+mapa_2,30,72.14,9.86,mapa
+mapa_2,60,75.41,9.86,mapa
+mapa_2,90,,,mapa com saldo fora da área capturada
+mapa_2,120,97.60,9.86,mapa
+tarefas,0,107.02,9.86,quadro aberto
+tarefas,30,108.04,9.86,quadro aberto
+tarefas,60,128.65,9.86,quadro aberto
+tarefas,90,130.23,9.86,quadro aberto
+tarefas,120,139.65,9.86,quadro aberto
+recepcao,0,9.48,9.86,recepção nível 67
+recepcao,120,47.95,9.86,recepção nível 67
+recepcao,240,90.93,9.86,recepção nível 67
+recepcao,360,126.15,9.86,recepção nível 67
+recepcao,480,164.35,9.86,recepção nível 67
+recepcao,600,207.60,9.86,recepção nível 67
